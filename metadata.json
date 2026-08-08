@@ -1,0 +1,6 @@
+{
+  "name": "AI Interviewer - Intelligent Technical Assessment Platform",
+  "description": "Autonomous AI Technical Interviewer - Adaptive questioning, curriculum RAG, candidate profile assessment, real-time evaluation, and structured report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

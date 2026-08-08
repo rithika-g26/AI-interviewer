@@ -1,0 +1,103 @@
+[
+  {
+    "id": "cand_001",
+    "name": "Alex Rivera",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "target_role": "Senior AI Systems Engineer",
+    "experience_level": "Intermediate",
+    "cohort_progress": "28 / 31 Days Completed",
+    "completed_missions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 26, 27, 28, 29, 30, 31],
+    "skipped_topics": [
+      { "day": 21, "topic": "MCP Architecture & Protocol Essentials", "reason": "Allocated time to RAG optimization" },
+      { "day": 22, "topic": "Building Custom MCP Servers for Data Sources", "reason": "Prioritized LangGraph project" },
+      { "day": 23, "topic": "MCP Host Integration in Agent Frameworks", "reason": "Skipped due to cohort project overlap" }
+    ],
+    "attempts": [
+      { "mission": "Day 3 Naive RAG Implementation", "status": "Passed (Score: 92%)", "notes": "Solid understanding of context formatting." },
+      { "mission": "Day 6 HNSW Indexing Tuning", "status": "Passed after 2 attempts (Score: 84%)", "notes": "Initially struggled with recall vs efSearch trade-off." },
+      { "mission": "Day 16 ReAct Agent Tool Loop", "status": "Passed (Score: 95%)", "notes": "Implemented custom error handling loop." },
+      { "mission": "Day 28 Streaming SSE API", "status": "Passed (Score: 90%)", "notes": "Handled client reconnects well." }
+    ],
+    "learning_signals": {
+      "strong_domains": ["RAG Architecture", "ReAct Tool Use", "Prompts & Reasoning", "Streaming Services"],
+      "weak_domains": ["Model Context Protocol (MCP)", "Vector DB Index Parameters (HNSW vs IVF-PQ)"],
+      "learning_velocity": "High",
+      "code_preference": "Python & FastAPI"
+    },
+    "bio": "Alex has a strong background in backend engineering and spent the 31-day cohort mastering RAG pipelines and LangGraph multi-agent systems. Needs evaluation on RAG failure modes, agent error recovery, and skipped MCP concepts."
+  },
+  {
+    "id": "cand_002",
+    "name": "Priya Sharma",
+    "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
+    "target_role": "Lead Agentic AI Architect",
+    "experience_level": "Advanced",
+    "cohort_progress": "31 / 31 Days Completed",
+    "completed_missions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31],
+    "skipped_topics": [],
+    "attempts": [
+      { "mission": "Day 17 LangGraph Supervisor Agent", "status": "Passed (Score: 98%)", "notes": "Exceptional multi-agent message routing design." },
+      { "mission": "Day 22 Custom MCP Server", "status": "Passed (Score: 96%)", "notes": "Built standard STDIO and SSE MCP transports." },
+      { "mission": "Day 30 Ragas Evaluation Pipeline", "status": "Passed (Score: 94%)", "notes": "Comprehensive CI/CD setup." }
+    ],
+    "learning_signals": {
+      "strong_domains": ["Agentic Orchestration", "MCP Protocols", "LLM Evaluation", "System Prompts"],
+      "weak_domains": ["Edge-case Docker GPU Bindings", "BM25 Sparse Tuning"],
+      "learning_velocity": "Exceptional",
+      "code_preference": "TypeScript & Python"
+    },
+    "bio": "Priya completed all 31 missions of the cohort with top scores. She excels in agent state management, custom MCP servers, and enterprise evaluation pipelines."
+  },
+  {
+    "id": "cand_003",
+    "name": "Marcus Chen",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+    "target_role": "Full-Stack AI Developer",
+    "experience_level": "Beginner",
+    "cohort_progress": "22 / 31 Days Completed",
+    "completed_missions": [1, 2, 3, 6, 7, 9, 11, 12, 13, 16, 18, 21, 26, 27, 28],
+    "skipped_topics": [
+      { "day": 4, "topic": "Query Transformation & Multi-Query Expansion", "reason": "Skipped due to time constraints" },
+      { "day": 5, "topic": "Reranking & Context Compression", "reason": "Focusing on core React frontend" },
+      { "day": 10, "topic": "Vector DB Evaluation & Benchmarking", "reason": "Skipped benchmarking section" },
+      { "day": 17, "topic": "Multi-Agent Collaboration", "reason": "Found LangGraph syntax complex" }
+    ],
+    "attempts": [
+      { "mission": "Day 3 Naive RAG", "status": "Passed on 2nd try (Score: 78%)", "notes": "Needed guidance on chunk overlap." },
+      { "mission": "Day 12 Pydantic Structured Output", "status": "Passed (Score: 88%)", "notes": "Good grasp of schema definition." },
+      { "mission": "Day 27 Cloud Run Deployment", "status": "Passed (Score: 85%)", "notes": "Deployed Dockerized Vite + Express service." }
+    ],
+    "learning_signals": {
+      "strong_domains": ["Containerization", "Pydantic Schemas", "Naive RAG", "Cloud Deployment"],
+      "weak_domains": ["Advanced Retrieval (HyDE, Reranking)", "Multi-Agent Graph Architectures", "Vector Index Benchmarking"],
+      "learning_velocity": "Moderate",
+      "code_preference": "React, TypeScript, Express"
+    },
+    "bio": "Marcus transitioned from full-stack web dev to AI engineering. Strong on application deployment and schema validation, but needs testing on RAG retrieval failure modes and agent multi-step loops."
+  },
+  {
+    "id": "cand_004",
+    "name": "Elena Rostova",
+    "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80",
+    "target_role": "AI Safety & Production Engineer",
+    "experience_level": "Intermediate",
+    "cohort_progress": "29 / 31 Days Completed",
+    "completed_missions": [1, 2, 3, 4, 5, 8, 9, 10, 11, 12, 14, 15, 16, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31],
+    "skipped_topics": [
+      { "day": 13, "topic": "Chain-of-Thought & Reasoning Engineering", "reason": "Working on red teaming benchmarks" },
+      { "day": 20, "topic": "Autonomous Coding & Environment Execution Agents", "reason": "Out of scope for enterprise policy" }
+    ],
+    "attempts": [
+      { "mission": "Day 15 Promptfoo Red Teaming", "status": "Passed (Score: 96%)", "notes": "Identified subtle prompt injection vectors." },
+      { "mission": "Day 24 MCP Governance & Security", "status": "Passed (Score: 92%)", "notes": "Implemented OAuth scope checks." },
+      { "mission": "Day 31 Token Rate Limiter", "status": "Passed (Score: 95%)", "notes": "Redis token bucket implementation." }
+    ],
+    "learning_signals": {
+      "strong_domains": ["Production AI Safety", "Observability & OpenTelemetry", "MCP Security", "RAG Evaluation"],
+      "weak_domains": ["Tree of Thoughts reasoning", "Autonomous sandbox code execution"],
+      "learning_velocity": "High",
+      "code_preference": "Python & Rust"
+    },
+    "bio": "Elena focuses heavily on production safety, guardrails, and enterprise governance in AI systems. Ready for deep technical questioning on rate limiting, prompt injection defenses, and observability."
+  }
+]

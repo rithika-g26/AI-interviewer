@@ -1,0 +1,343 @@
+[
+  {
+    "day": 1,
+    "module": "RAG & Embeddings",
+    "topic": "Fundamentals of Embeddings & Vector Representations",
+    "learning_objectives": [
+      "Understand high-dimensional vector spaces and dense vs sparse embeddings",
+      "Compare cosine similarity, dot product, and Euclidean distance metrics",
+      "Generate embeddings using OpenAI, Cohere, and open-source models"
+    ],
+    "tools_used": ["Sentence-Transformers", "PyTorch", "NumPy"]
+  },
+  {
+    "day": 2,
+    "module": "RAG & Embeddings",
+    "topic": "Text Chunking & Document Processing Pipelines",
+    "learning_objectives": [
+      "Implement fixed-size, sentence-level, and semantic chunking strategies",
+      "Evaluate chunk overlap impact on retrieval recall and context window utilization",
+      "Handle PDF, Markdown, and HTML document parsing"
+    ],
+    "tools_used": ["LangChain", "LlamaIndex", "Unstructured"]
+  },
+  {
+    "day": 3,
+    "module": "RAG & Embeddings",
+    "topic": "Naive vs Advanced Retrieval-Augmented Generation",
+    "learning_objectives": [
+      "Build an end-to-end naive RAG pipeline with context injection",
+      "Identify failure modes: hallucination, lost-in-the-middle, and irrelevant retrieval",
+      "Implement prompt templates for context-aware generation"
+    ],
+    "tools_used": ["Python", "Gemini API", "ChromaDB"]
+  },
+  {
+    "day": 4,
+    "module": "RAG & Embeddings",
+    "topic": "Query Transformation & Multi-Query Expansion",
+    "learning_objectives": [
+      "Implement Sub-Query Decomposition and Step-Back Prompting",
+      "Generate synthetic query variants using HyDE (Hypothetical Document Embeddings)",
+      "Reciprocal Rank Fusion (RRF) for merging multi-query retrieval results"
+    ],
+    "tools_used": ["LangChain", "Gemini 3.6 Flash"]
+  },
+  {
+    "day": 5,
+    "module": "RAG & Embeddings",
+    "topic": "Reranking & Context Compression",
+    "learning_objectives": [
+      "Implement Cross-Encoder reranking models (e.g., Cohere Rerank, BGE-Reranker)",
+      "Reduce context window noise using sentence-level extractive compression",
+      "Measure precision@k and MAP improvements post-reranking"
+    ],
+    "tools_used": ["Cohere API", "CrossEncoder", "FlashRank"]
+  },
+  {
+    "day": 6,
+    "module": "Vector Databases",
+    "topic": "Vector Indexing Algorithms: HNSW vs IVF-PQ",
+    "learning_objectives": [
+      "Analyze Hierarchical Navigable Small World (HNSW) graph constructs",
+      "Understand Inverted File with Product Quantization (IVF-PQ) trade-offs between memory and recall",
+      "Tune index parameters (M, efConstruction, efSearch)"
+    ],
+    "tools_used": ["Faiss", "Pinecone", "Qdrant"]
+  },
+  {
+    "day": 7,
+    "module": "Vector Databases",
+    "topic": "Hybrid Search & Sparse-Dense Retrieval",
+    "learning_objectives": [
+      "Combine BM25 sparse keyword search with dense vector similarity",
+      "Optimize alpha parameter weights for hybrid fusion scoring",
+      "Build hybrid retrieval using Qdrant / Weaviate native indexing"
+    ],
+    "tools_used": ["Qdrant", "Elasticsearch", "BM25Okapi"]
+  },
+  {
+    "day": 8,
+    "module": "Vector Databases",
+    "topic": "Metadata Filtering & Multi-Tenancy in Vector DBs",
+    "learning_objectives": [
+      "Compare pre-filtering, post-filtering, and single-stage filtering in vector DBs",
+      "Design multi-tenant partition strategies for isolated vector collections",
+      "Benchmark filtering overhead on query latency"
+    ],
+    "tools_used": ["Pinecone", "Milvus", "Pgvector"]
+  },
+  {
+    "day": 9,
+    "module": "Vector Databases",
+    "topic": "Pgvector & Relational Vector Storage",
+    "learning_objectives": [
+      "Set up PostgreSQL with pgvector extension for SQL + vector queries",
+      "Build HNSW and IVFFlat indexes in PostgreSQL",
+      "Execute hybrid queries mixing relational joins and vector distance"
+    ],
+    "tools_used": ["PostgreSQL", "Pgvector", "Drizzle ORM"]
+  },
+  {
+    "day": 10,
+    "module": "Vector Databases",
+    "topic": "Vector DB Evaluation & Benchmarking",
+    "learning_objectives": [
+      "Measure QPS (Queries Per Second), Latency (p95/p99), and Recall@K",
+      "Evaluate memory footprint and disk I/O under concurrent load",
+      "Select optimal vector DB based on scale and infrastructure requirements"
+    ],
+    "tools_used": ["Locust", "VectorDB Bench", "Python"]
+  },
+  {
+    "day": 11,
+    "module": "Prompt Engineering",
+    "topic": "System Prompting, Persona & Few-Shot In-Context Learning",
+    "learning_objectives": [
+      "Design robust system prompts with strict behavioral boundaries",
+      "Construct dynamic Few-Shot exemplars using semantic similarity selector",
+      "Mitigate prompt injection and jailbreak attacks"
+    ],
+    "tools_used": ["Gemini API", "Promptfoo"]
+  },
+  {
+    "day": 12,
+    "module": "Prompt Engineering",
+    "topic": "Structured Output Generation & Schema Enforcement",
+    "learning_objectives": [
+      "Enforce JSON Schema and Pydantic schema responses from LLMs",
+      "Handle JSON parsing retries and schema repair strategies",
+      "Compare native responseMimeType vs guided generation"
+    ],
+    "tools_used": ["Pydantic", "Instructor", "Gemini Schema Engine"]
+  },
+  {
+    "day": 13,
+    "module": "Prompt Engineering",
+    "topic": "Chain-of-Thought & Reasoning Engineering",
+    "learning_objectives": [
+      "Implement Zero-Shot CoT, Manual CoT, and Self-Consistency Sampling",
+      "Apply Tree of Thoughts (ToT) for multi-path reasoning search",
+      "Leverage Gemini thinking models with thinkingLevel configurations"
+    ],
+    "tools_used": ["Gemini 3.6 Flash", "Python"]
+  },
+  {
+    "day": 14,
+    "module": "Prompt Engineering",
+    "topic": "LLM Cache Optimization & System Tokens",
+    "learning_objectives": [
+      "Leverage Context Caching for large static system instructions and documentation",
+      "Calculate cost reductions and TTFT (Time To First Token) improvements",
+      "Implement prompt template token management"
+    ],
+    "tools_used": ["Gemini Context Caching API", "Tiktoken"]
+  },
+  {
+    "day": 15,
+    "module": "Prompt Engineering",
+    "topic": "Automated Prompt Evaluation & Red Teaming",
+    "learning_objectives": [
+      "Run automated prompt test suites using LLM-as-a-Judge",
+      "Implement adversarial prompt testing for safety boundaries",
+      "Version control prompts using Git and registry tools"
+    ],
+    "tools_used": ["Promptfoo", "Ragas", "DeepEval"]
+  },
+  {
+    "day": 16,
+    "module": "Agentic AI",
+    "topic": "ReAct Paradigm & Tool Use Architectures",
+    "learning_objectives": [
+      "Build a ReAct (Reasoning + Acting) loop from scratch in Python",
+      "Implement Function Calling tool definitions and parsing",
+      "Handle execution errors and multi-step tool feedback loops"
+    ],
+    "tools_used": ["Python", "Gemini Function Calling API"]
+  },
+  {
+    "day": 17,
+    "module": "Agentic AI",
+    "topic": "Multi-Agent Collaboration & Delegation Frameworks",
+    "learning_objectives": [
+      "Architect hierarchical multi-agent teams (Supervisor & Workers)",
+      "Design agent message buses and shared memory states",
+      "Implement orchestrations with LangGraph and CrewAI"
+    ],
+    "tools_used": ["LangGraph", "CrewAI", "AutoGen"]
+  },
+  {
+    "day": 18,
+    "module": "Agentic AI",
+    "topic": "Agent Memory & State Management",
+    "learning_objectives": [
+      "Implement short-term working memory vs long-term episodic memory",
+      "Manage message window truncation and semantic memory summarize nodes",
+      "Persist agent state machine checkpoints to storage"
+    ],
+    "tools_used": ["LangGraph Checkpointers", "Redis", "SQLite"]
+  },
+  {
+    "day": 19,
+    "module": "Agentic AI",
+    "topic": "Human-in-the-Loop & Execution Guardrails",
+    "learning_objectives": [
+      "Implement approval gates for destructive tool calls (DB writes, API calls)",
+      "Set up dynamic tool routing and fallback execution paths",
+      "Enforce maximum iteration limits and time budgets"
+    ],
+    "tools_used": ["LangGraph", "Guardrails AI"]
+  },
+  {
+    "day": 20,
+    "module": "Agentic AI",
+    "topic": "Autonomous Coding & Environment Execution Agents",
+    "learning_objectives": [
+      "Build code execution sandbox tool integrations (Docker/E2B)",
+      "Implement self-correcting code generation loops based on tracebacks",
+      "Evaluate agent task completion rates on benchmark suites"
+    ],
+    "tools_used": ["E2B Sandbox", "Docker", "Python"]
+  },
+  {
+    "day": 21,
+    "module": "Model Context Protocol (MCP)",
+    "topic": "MCP Architecture & Protocol Essentials",
+    "learning_objectives": [
+      "Understand the Client-Host-Server MCP specification",
+      "Implement JSON-RPC 2.0 message transports (STDIO, SSE)",
+      "Expose local tools, resources, and prompts over MCP"
+    ],
+    "tools_used": ["MCP SDK", "TypeScript", "Python"]
+  },
+  {
+    "day": 22,
+    "module": "Model Context Protocol (MCP)",
+    "topic": "Building Custom MCP Servers for Data Sources",
+    "learning_objectives": [
+      "Build an MCP server connecting LLMs to SQL databases and REST APIs",
+      "Implement dynamic resource subscriptions and context notifications",
+      "Enforce access control and credential segregation in MCP"
+    ],
+    "tools_used": ["MCP Python SDK", "FastAPI", "SQLite"]
+  },
+  {
+    "day": 23,
+    "module": "Model Context Protocol (MCP)",
+    "topic": "MCP Host Integration in Agent Frameworks",
+    "learning_objectives": [
+      "Connect agent frameworks to multiple remote MCP server endpoints",
+      "Aggregate tool definitions from distinct MCP servers dynamically",
+      "Handle connection lifecycles and standard transport error recovery"
+    ],
+    "tools_used": ["LangChain MCP Adapters", "Claude Desktop", "Custom Host"]
+  },
+  {
+    "day": 24,
+    "module": "Model Context Protocol (MCP)",
+    "topic": "Security & Permission Governance in MCP",
+    "learning_objectives": [
+      "Audit MCP server capability declarations and scopes",
+      "Implement OAuth 2.0 token delegation for MCP resources",
+      "Mitigate malicious tool injection across untrusted MCP servers"
+    ],
+    "tools_used": ["OAuth 2.0", "JWT", "MCP Inspector"]
+  },
+  {
+    "day": 25,
+    "module": "Model Context Protocol (MCP)",
+    "topic": "Production MCP Orchestration & Gateway",
+    "learning_objectives": [
+      "Deploy scalable MCP gateways behind load balancers",
+      "Monitor MCP request/response latencies and token usage",
+      "Build real-time enterprise AI tools using MCP"
+    ],
+    "tools_used": ["Docker", "Nginx", "Prometheus"]
+  },
+  {
+    "day": 26,
+    "module": "AI Deployment",
+    "topic": "Containerizing AI Applications & Microservices",
+    "learning_objectives": [
+      "Optimize Dockerfiles for Python/Node AI apps (multi-stage builds)",
+      "Manage C++ bindings and GPU/CPU dependencies in containers",
+      "Configure environment secrets injection for API keys"
+    ],
+    "tools_used": ["Docker", "Docker Compose", "Cloud Run"]
+  },
+  {
+    "day": 27,
+    "module": "AI Deployment",
+    "topic": "Serverless & Cloud Deployment Strategies",
+    "learning_objectives": [
+      "Deploy full-stack AI applications to Google Cloud Run",
+      "Configure auto-scaling, concurrency limits, and health checks",
+      "Set up reverse proxies and custom domain routing"
+    ],
+    "tools_used": ["GCP Cloud Run", "Vercel", "Terraform"]
+  },
+  {
+    "day": 28,
+    "module": "AI Deployment",
+    "topic": "Streaming Responses (SSE) & WebSocket Architectures",
+    "learning_objectives": [
+      "Implement Server-Sent Events (SSE) for LLM streaming text response",
+      "Build real-time bidirectional WebSocket channels for audio/live chat",
+      "Handle connection drops, reconnects, and backpressure"
+    ],
+    "tools_used": ["Express.js", "FastAPI", "WebSockets"]
+  },
+  {
+    "day": 29,
+    "module": "Production AI Systems",
+    "topic": "Observability, Tracing & Latency Optimization",
+    "learning_objectives": [
+      "Instrument OpenTelemetry tracing across agent tool calls and RAG pipelines",
+      "Monitor TTFT (Time to First Token), TPS (Tokens Per Second), and total latency",
+      "Track LLM API cost consumption per user and request"
+    ],
+    "tools_used": ["LangSmith", "Phoenix Arize", "OpenTelemetry"]
+  },
+  {
+    "day": 30,
+    "module": "Production AI Systems",
+    "topic": "Evaluation Frameworks & LLM-as-a-Judge",
+    "learning_objectives": [
+      "Implement RAG Triad evaluation: Faithfulness, Answer Relevance, Context Relevance",
+      "Build automated CI/CD evaluation test suites using Ragas",
+      "Detect model drift and regression in production responses"
+    ],
+    "tools_used": ["Ragas", "DeepEval", "Pytest"]
+  },
+  {
+    "day": 31,
+    "module": "Production AI Systems",
+    "topic": "Production Safety, Rate Limiting & Enterprise Guardrails",
+    "learning_objectives": [
+      "Implement Token Bucket rate limiting and circuit breakers for AI APIs",
+      "Integrate PII scrubbing and content moderation guardrails",
+      "Build failover fallback models (e.g. Gemini 3.6 Flash -> Backup Model)"
+    ],
+    "tools_used": ["NeMo Guardrails", "Redis Rate Limiter", "Gemini API"]
+  }
+]
